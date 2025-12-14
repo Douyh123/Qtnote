@@ -140,6 +140,13 @@
       </property>
       <layout class="QHBoxLayout" name="horizontalLayout_2">
        <item>
+        <widget class="QLabel" name="label_char_count">
+         <property name="text">
+          <string>字符数:0</string>
+         </property>
+        </widget>
+       </item>
+       <item>
         <spacer name="horizontalSpacer_2">
          <property name="orientation">
           <enum>Qt::Horizontal</enum>
@@ -153,14 +160,14 @@
         </spacer>
        </item>
        <item>
-        <widget class="QLabel" name="label">
+        <widget class="QLabel" name="label_posation">
          <property name="text">
-          <string>第一列</string>
+          <string>行：1列：1</string>
          </property>
         </widget>
        </item>
        <item>
-        <widget class="QLabel" name="label_2">
+        <widget class="QLabel" name="lable_code">
          <property name="text">
           <string>UTF-8</string>
          </property>
